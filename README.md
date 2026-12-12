@@ -61,27 +61,6 @@ Some important relationships used during analysis include:
 
 These relationships allow analysis across multiple business dimensions.
 
-## Project Folder Structure
-
-```text
-sakila-sql-data-analysis/
-│
-├── Dataset/
-│   ├── sakila-schema.sql
-│   └── sakila-data.sql
-│
-├── SQL_Analysis/
-│   └── sakila_Project_Solution.sql
-│
-├── Question_Bank/
-│   └── Sakila_SQL_Data_Analysis_Question_Bank.pdf
-│
-├── Database_Model/
-│   └── sakila.mwb
-│
-└── README.md
-```
-
 **Folder descriptions:**
 
 - **Dataset:** Original Sakila database schema and sample data scripts.
